@@ -11,10 +11,21 @@ email:{
     unique:true,
     required:true
 },
+password:{
+
+    type:String,
+    min:8,
+    max:16
+},
 avatar:{
 
 
     type:String
+},
+gender:{
+    type:String,
+    enum:["Male","Female","Other"],
+    default:"Male"
 },
 credits:{
 
