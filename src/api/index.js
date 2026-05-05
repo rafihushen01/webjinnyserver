@@ -17,7 +17,7 @@ methods:["GET","POST","PUT","DELETE","PATCH"],
 origin:[
 "http://localhost:5173",
 "http://localhost:5174",
-"https://webjinny.vercel.app"
+"https://webjinnyy.vercel.app"
 ],
 credentials:true
 }))
